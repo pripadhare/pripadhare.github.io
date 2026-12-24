@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>传媒剧mv入口17C_青柠光影传媒剧mv聚合_在线MV观看入口导航</title>
+<meta name="description" content="青柠光影是专注传媒剧mv的在线聚合入口，提供17C传媒剧mv入口导航、热门MV榜单、分类筛选与观看指引，页面轻量响应式，移动端同样顺畅。">
+<meta name="keywords" content="传媒剧mv入口17C,传媒剧mv,17C,青柠光影,在线MV观看">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#182130;
+  --ink-soft:#3c4a5e;
+  --muted:#6b7a90;
+  --brand:#0f7d6b;
+  --brand-deep:#0a5c4f;
+  --brand-light:#d9f2ec;
+  --accent:#e8792f;
+  --accent-light:#fdeee2;
+  --line:#dfe6ee;
+  --surface:#ffffff;
+  --canvas:#f4f7fa;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,33,48,.09);
+  --shadow-sm:0 4px 14px rgba(24,33,48,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--canvas);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:1.08rem}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;min-height:68px;padding:.5rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-deep)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);align-items:center;justify-content:center;background:#fff;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink)
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.site-nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.site-nav a{
+  padding:.5rem .95rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover{background:var(--brand-light);color:var(--brand-deep)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#08221f 0%,#0f5046 45%,#14606f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(600px 300px at 78% 18%,rgba(232,121,47,.35),transparent 70%),
+    radial-gradient(520px 320px at 12% 90%,rgba(217,242,236,.18),transparent 70%);
+}
+.hero-inner{position:relative;z-index:1;display:grid;gap:2rem;padding:3.5rem 0 4rem;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center}
+.hero h1{color:#fff}
+.hero h1 span{color:#ffd7b3}
+.hero p{color:rgba(255,255,255,.85);font-size:1.02rem;max-width:44ch}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:#ffb27a;display:block}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.4rem;border-radius:12px;font-weight:600;font-size:.96rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(232,121,47,.35)}
+.btn-primary:hover{transform:translateY(-2px);background:#f08c46}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.18)}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.84rem;color:rgba(255,255,255,.7)}
+.hero-art{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.16)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ---------- section base ---------- */
+.section{padding:3.6rem 0}
+.section-head{max-width:66ch;margin-bottom:1.8rem}
+.section-head .tagline{color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:2px;margin-bottom:.4rem}
+.section-head p{margin-bottom:0}
+
+/* ---------- filter ---------- */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .9rem;flex:1 1 240px;box-shadow:var(--shadow-sm)}
+.search-box input{border:none;outline:none;flex:1;font-size:.95rem;color:var(--ink);background:transparent}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-soft);transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+
+/* ---------- card grid ---------- */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(265px,1fr))}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfe0d7}
+.card-media{position:relative;overflow:hidden;background:#0d2030}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(15,125,107,.92);color:#fff;
+  font-size:.76rem;padding:.2rem .6rem;border-radius:8px;letter-spacing:.5px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0}
+.card-meta{display:flex;gap:.8rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.card-body p{font-size:.9rem;margin:0;flex:1}
+.card-foot{display:flex;align-items:center;gap:.6rem;padding-top:.3rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;color:var(--ink-soft);
+  padding:.3rem .6rem;border-radius:9px;transition:.18s;
+}
+.icon-btn:hover{background:var(--brand-light);color:var(--brand-deep)}
+.icon-btn[aria-pressed="true"].like{color:#d9480f;background:var(--accent-light)}
+.icon-btn[aria-pressed="true"].fav{color:var(--brand-deep);background:var(--brand-light)}
+.icon-btn svg{width:16px;height:16px;fill:currentColor}
+.card-link{margin-left:auto;font-size:.85rem;font-weight:600;color:var(--brand);white-space:nowrap}
+.card-link:hover{text-decoration:underline}
+
+/* ---------- guide / steps ---------- */
+.guide-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.step{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.4rem;border:1px solid var(--line);
+  position:relative;transition:box-shadow .2s,transform .2s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.step .num{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:800;margin-bottom:.9rem;
+  font-size:1.05rem;
+}
+.step p{font-size:.92rem;margin:0}
+
+/* ---------- news list ---------- */
+.two-col{display:grid;gap:2rem;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);align-items:start}
+.news-list{display:flex;flex-direction:column;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:150px minmax(0,1fr);gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.news-item:hover{box-shadow:var(--shadow-sm);border-color:#bfe0d7}
+.news-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.news-item h3{font-size:1rem;margin:0 0 .35rem}
+.news-item p{font-size:.88rem;margin:0}
+.news-date{font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.5px}
+.aside-card{background:linear-gradient(160deg,#0f4d43,#123c50);color:#fff;border-radius:var(--radius);padding:1.6rem}
+.aside-card h3{color:#fff}
+.aside-card p{color:rgba(255,255,255,.82);font-size:.9rem}
+.aside-list{list-style:none;padding:0;margin:1rem 0 0;display:flex;flex-direction:column;gap:.6rem}
+.aside-list li{display:flex;gap:.6rem;font-size:.9rem;color:rgba(255,255,255,.85)}
+.aside-list b{color:#ffd7b3;flex:0 0 auto}
+
+/* ---------- faq ---------- */
+.faq{display:flex;flex-direction:column;gap:.8rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;font-weight:600;font-size:.98rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{background:#f7fafc}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;border-top:1px solid var(--line)}
+.faq-a p{font-size:.92rem;margin:.9rem 0 0}
+.faq-item.open .faq-a{display:block}
+
+/* ---------- cta strip ---------- */
+.cta-strip{
+  background:linear-gradient(110deg,var(--accent),#d95d1c);
+  border-radius:22px;padding:2.4rem 1.8rem;color:#fff;text-align:center;
+  box-shadow:0 18px 40px rgba(217,93,28,.28);
+}
+.cta-strip h2{color:#fff}
+.cta-strip p{color:rgba(255,255,255,.9);max-width:56ch;margin-inline:auto}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.3rem}
+.cta-strip .btn-ghost{border-color:rgba(255,255,255,.65)}
+.cta-strip .btn-primary{background:#fff;color:#c14e12;box-shadow:0 8px 20px rgba(0,0,0,.15)}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0e1b26;color:rgba(255,255,255,.72);padding:3rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:.98rem}
+.site-footer p{color:rgba(255,255,255,.66);font-size:.88rem}
+.footer-links{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.45rem;font-size:.88rem}
+.footer-links a:hover{color:#ffd7b3}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;font-size:1.1rem;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12222f;color:#fff;padding:.7rem 1.3rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:minmax(0,1fr);padding:2.8rem 0 3.2rem}
+  .hero-art{order:-1}
+  .two-col{grid-template-columns:minmax(0,1fr)}
+  .section{padding:2.8rem 0}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.15rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:flex}
+  .site-nav a{padding:.7rem .8rem}
+  .hero-stats{gap:1.2rem}
+  .news-item{grid-template-columns:110px minmax(0,1fr)}
+  .section-head{margin-bottom:1.4rem}
+  .card-foot{flex-wrap:wrap}
+  .card-link{margin-left:0}
+}
+@media (max-width:480px){
+  h1{font-size:1.6rem}
+  .btn{width:100%}
+  .hero-actions .btn{width:100%}
+  .news-item{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"青柠光影",
+  "alternateName":"传媒剧mv入口17C",
+  "url":"https://www.qingning-guangying.example/",
+  "description":"青柠光影是专注传媒剧mv的在线聚合入口，提供17C传媒剧mv入口导航、热门MV榜单与分类筛选。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.qingning-guangying.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"青柠光影",
+  "description":"传媒剧mv入口17C聚合导航品牌",
+  "logo":"https://www.qingning-guangying.example/logo.png",
+  "slogan":"一处入口，看遍优质传媒剧MV"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="青柠光影首页">
+      <span class="logo-mark" aria-hidden="true">影</span>
+      青柠光影
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">
+      <span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#works">MV榜单</a>
+      <a href="#guide">入口指引</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>传媒剧MV · 稳定入口导航</span>
+        <h1 id="heroTitle">传媒剧mv入口17C，<span>一处入口看遍优质MV</span></h1>
+        <p>青柠光影把零散分布的传媒剧MV内容整理成清晰的入口索引，提供17C传媒剧mv入口导航、分类榜单与观看指引，帮助你在手机和电脑上都快速找到想看的那一支。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览MV榜单</a>
+          <a class="btn btn-ghost" href="#guide">查看入口指引</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,280+</b><span>已收录MV条目</span></div>
+          <div><b>36</b><span>内容分类标签</span></div>
+          <div><b>99.2%</b><span>入口可用率</span></div>
+        </div>
+      </div>
+      <figure class="hero-art" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1200&q=70"
+             alt="灯光舞台上拍摄的传媒剧MV现场，歌手持麦克风演唱" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tagline">WORKS</div>
+        <h2 id="worksTitle">传媒剧MV热门榜单</h2>
+        <p>每一条目都标注了题材、时长与更新日期，可按标签筛选，也可直接输入名称查找。点击「进入」即跳转对应入口页面。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索MV名称、题材或导演，例如：都市、刘导演" aria-label="搜索传媒剧MV">
+        </label>
+        <div class="chips" id="chips" role="group" aria-label="MV标签筛选">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="都市">都市</button>
+          <button class="chip" data-tag="古风">古风</button>
+          <button class="chip" data-tag="悬疑">悬疑</button>
+          <button class="chip" data-tag="青春">青春</button>
+          <button class="chip" data-tag="纪实">纪实</button>
+        </div>
+      </div>
+
+      <p class="result-hint" id="resultHint" aria-live="polite">共显示 6 条结果</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="都市" data-keywords="都市 城中夜行 林清和 短剧">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=800&q=70"
+                 alt="都市夜景中霓虹灯牌映照下的街道，对应传媒剧MV《城中夜行》" width="800" height="500" loading="lazy">
+            <span class="card-badge">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>城中夜行</h3>
+            <div class="card-meta"><span>导演 林清和</span><span>时长 4′12″</span><span>2026-11-28</span></div>
+            <p>以凌晨的城市街道为线索，用长镜头记录一位夜班司机的心境变化，配乐以低频贝斯铺底。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false" data-count="864" aria-label="点赞 城中夜行">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.3l.9-4.5.03-.35c0-.41-.17-.79-.44-1.06L13.17 1 6.6 7.59C6.22 7.97 6 8.49 6 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg>
+                <span class="like-num">864</span>
+              </button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏 城中夜行">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3H7a2 2 0 0 0-2 2v16l7-3 7 3V5a2 2 0 0 0-2-2z"/></svg>
+                <span class="fav-text">收藏</span>
+              </button>
+              <a class="card-link" href="#guide">进入 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="古风" data-keywords="古风 长亭外 沈砚 国风">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+                 alt="夜色山峦与星辰薄雾，对应古风传媒剧MV《长亭外》的画面意象" width="800" height="500" loading="lazy">
+            <span class="card-badge">古风</span>
+          </div>
+          <div class="card-body">
+            <h3>长亭外</h3>
+            <div class="card-meta"><span>导演 沈砚</span><span>时长 5′03″</span><span>2026-11-12</span></div>
+            <p>以水墨转场串联离别场景，古琴与洞箫交替出现，画面色调偏冷，适合安静环境下观看。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false" data-count="712" aria-label="点赞 长亭外">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.3l.9-4.5.03-.35c0-.41-.17-.79-.44-1.06L13.17 1 6.6 7.59C6.22 7.97 6 8.49 6 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg>
+                <span class="like-num">712</span>
+              </button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏 长亭外">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3H7a2 2 0 0 0-2 2v16l7-3 7 3V5a2 2 0 0 0-2-2z"/></svg>
+                <span class="fav-text">收藏</span>
+              </button>
+              <a class="card-link" href="#guide">进入 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-keywords="悬疑 第七格 顾行舟 反转">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509114397022-ed747cca3f65?auto=format&fit=crop&w=800&q=70"
+                 alt="暗调走廊尽头的一束光，对应悬疑传媒剧MV《第七格》" width="800" height="500" loading="lazy">
+            <span class="card-badge">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七格</h3>
+            <div class="card-meta"><span>导演 顾行舟</span><span>时长 4′46″</span><span>2026-10-30</span></div>
+            <p>镜头语言偏冷，反复出现的方格成为关键符号，结尾一次反转带来明显的叙事收束。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false" data-count="1096" aria-label="点赞 第七格">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.3l.9-4.5.03-.35c0-.41-.17-.79-.44-1.06L13.17 1 6.6 7.59C6.22 7.97 6 8.49 6 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg>
+                <span class="like-num">1096</span>
+              </button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏 第七格">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3H7a2 2 0 0 0-2 2v16l7-3 7 3V5a2 2 0 0 0-2-2z"/></svg>
+                <span class="fav-text">收藏</span>
+              </button>
+              <a class="card-link" href="#guide">进入 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="青春" data-keywords="青春 操场三点半 苏念念 校园">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70"
+                 alt="阳光下的操场跑道与树影，对应青春传媒剧MV《操场三点半》" width="800" height="500" loading="lazy">
+            <span class="card-badge">青春</span>
+          </div>
+          <div class="card-body">
+            <h3>操场三点半</h3>
+            <div class="card-meta"><span>导演 苏念念</span><span>时长 3′58″</span><span>2026-10-08</span></div>
+            <p>午后逆光拍摄的校园场景，节奏轻快，合唱段落在操场边缘自然完成，整体明度较高。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false" data-count="538" aria-label="点赞 操场三点半">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.3l.9-4.5.03-.35c0-.41-.17-.79-.44-1.06L13.17 1 6.6 7.59C6.22 7.97 6 8.49 6 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg>
+                <span class="like-num">538</span>
+              </button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏 操场三点半">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3H7a2 2 0 0 0-2 2v16l7-3 7 3V5a2 2 0 0 0-2-2z"/></svg>
+                <span class="fav-text">收藏</span>
+              </button>
+              <a class="card-link" href="#guide">进入 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪实" data-keywords="纪实 海风十二公里 郑远 纪录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70"
+                 alt="海岸线上翻涌的浪花与远处帆影，对应纪实传媒剧MV《海风十二公里》" width="800" height="500" loading="lazy">
+            <span class="card-badge">纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>海风十二公里</h3>
+            <div class="card-meta"><span>导演 郑远</span><span>时长 6′20″</span><span>2026-09-21</span></div>
+            <p>跟拍一位沿海跑者的日常训练，同期声贯穿全片，几乎没有配乐，情绪克制而真实。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false" data-count="421" aria-label="点赞 海风十二公里">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.3l.9-4.5.03-.35c0-.41-.17-.79-.44-1.06L13.17 1 6.6 7.59C6.22 7.97 6 8.49 6 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg>
+                <span class="like-num">421</span>
+              </button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏 海风十二公里">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3H7a2 2 0 0 0-2 2v16l7-3 7 3V5a2 2 0 0 0-2-2z"/></svg>
+                <span class="fav-text">收藏</span>
+              </button>
+              <a class="card-link" href="#guide">进入 →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-keywords="都市 雨落地铁口 许闻 城市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60"
+                 alt="雨夜地铁口外的暖色灯光，对应都市传媒剧MV《雨落地铁口》" width="800" height="500" loading="lazy">
+            <span class="card-badge">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>雨落地铁口</h3>
+            <div class="card-meta"><span>导演 许闻</span><span>时长 4′05″</span><span>2026-09-03</span></div>
+            <p>拍摄于真实地铁出口，人群流动被处理成虚焦背景，主唱在一段长阶梯上完成独白式演唱。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" aria-pressed="false" data-count="655" aria-label="点赞 雨落地铁口">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.3l.9-4.5.03-.35c0-.41-.17-.79-.44-1.06L13.17 1 6.6 7.59C6.22 7.97 6 8.49 6 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg>
+                <span class="like-num">655</span>
+              </button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏 雨落地铁口">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3H7a2 2 0 0 0-2 2v16l7-3 7 3V5a2 2 0 0 0-2-2z"/></svg>
+                <span class="fav-text">收藏</span>
+              </button>
+              <a class="card-link" href="#guide">进入 →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="result-hint" id="emptyHint" hidden>没有匹配的条目，换个关键词或切换到「全部」标签试试。</p>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tagline">GUIDE</div>
+        <h2 id="guideTitle">四步完成一次靠谱的入口访问</h2>
+        <p>入口类页面的体验通常取决于网络环境与访问路径，下面四个步骤覆盖了大多数常见情况，照着做能显著降低打不开的概率。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>收藏首页地址</h3>
+          <p>把本页加入浏览器书签或桌面快捷方式，之后不必再重新搜索关键词，减少误入仿冒页面的风险。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>选择正确网络</h3>
+          <p>公共 Wi-Fi 偶发限速，建议切换到移动网络或家庭宽带；使用自定义 DNS 也能提升解析速度。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>清理缓存与 Cookie</h3>
+          <p>若长时间停留在旧版本界面，清除本站缓存后刷新一次，通常可恢复入口列表的最新状态。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>反馈异常入口</h3>
+          <p>遇到跳转失败或内容不符，可通过页面底部的方式反馈，我们会按批次更新索引并标注失效条目。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap two-col">
+      <div>
+        <div class="section-head">
+          <div class="tagline">NEWS</div>
+          <h2 id="newsTitle">传媒剧MV动态与观看解析</h2>
+          <p>从选题、拍摄到上线，传媒剧MV的节奏正在加快。以下内容整理自近期的公开信息与站内观察。</p>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1526397751294-331021109fbd?auto=format&fit=crop&w=400&q=60"
+                 alt="摄影棚内架设的灯光与轨道，用于传媒剧MV拍摄" width="400" height="300" loading="lazy">
+            <div>
+              <div class="news-date">2026-12-18</div>
+              <h3>年末档期集中上线，传媒剧MV题材更趋细分</h3>
+              <p>进入 12 月后，都市与悬疑两个方向的条目数量明显上升，制作周期普遍压缩到两周以内，竖屏与横屏双版本同步发布的占比已超过六成。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=400&q=60"
+                 alt="调音台与耳机特写，对应传媒剧MV后期混音工作" width="400" height="300" loading="lazy">
+            <div>
+              <div class="news-date">2026-12-09</div>
+              <h3>后期混音成为口碑分水岭，低频处理受关注</h3>
+              <p>在移动端外放的条件下，低频容易被压缩失真。不少团队开始为传媒剧MV单独制作一版轻量化混音，以适配手机扬声器的播放特性。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=400&q=60"
+                 alt="影院座位与银幕光影，对应传媒剧MV线下展映场景" width="400" height="300" loading="lazy">
+            <div>
+              <div class="news-date">2026-11-26</div>
+              <h3>17C入口导航机制优化，失效条目自动标注</h3>
+              <p>本站在 11 月下旬上线了新的可用性检测流程，入口在连续三次响应异常后会被自动降权，并在榜单页以灰色标签提示用户。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=400&q=60"
+                 alt="剪辑软件时间轴与双屏工作站特写" width="400" height="300" loading="lazy">
+            <div>
+              <div class="news-date">2026-11-08</div>
+              <h3>短周期制作流程普及，剪辑前置成为常态</h3>
+              <p>越来越多的传媒剧MV在拍摄现场就完成粗剪，导演与剪辑师同步沟通镜头取舍，减少了后期反复返工带来的时间损耗。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <aside class="aside-card" aria-labelledby="asideTitle">
+        <h3 id="asideTitle">本月入口观察</h3>
+        <p>基于站内可用性采样，以下是 12 月最值得留意的几项变化。</p>
+        <ul class="aside-list">
+          <li><b>01</b><span>晚间 20:00–23:00 为访问高峰，加载略慢属正常现象</span></li>
+          <li><b>02</b><span>古风类条目平均时长最长，达 5 分以上</span></li>
+          <li><b>03</b><span>移动端访问占比提升至 78%，页面已针对竖屏优化</span></li>
+          <li><b>04</b><span>新增「纪实」标签，收录独立拍摄风格内容</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tagline">FAQ</div>
+        <h2 id="faqTitle">关于入口的常见问题</h2>
+        <p>整理了访问过程中最常被问到的五个问题，点击即可展开查看。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面打不开时应该先检查什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先确认当前网络是否稳定，再尝试刷新或更换浏览器。若问题持续，建议清除本站缓存后重新访问首页，多数情况下可解决入口列表陈旧的问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索为什么找不到某个MV？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>搜索支持名称、导演与题材的部分匹配，如果条目标题中有生僻字或英文缩写，可以只输入其中两三个字。也可以先切换标签，再在缩小后的范围里检索。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏的数据会保存吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前版本的状态保存在浏览器本地，关闭页面后再打开同一浏览器仍可保留。更换设备或清除浏览器数据后需要重新操作一次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端观看需要注意什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议使用 Wi-Fi 环境观看，并关闭后台占用带宽的应用。横屏显示效果更好，部分长镜头在竖屏下会被裁切两侧画面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现条目信息有误怎么反馈？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以通过页面底部的邮箱提交条目名称与截图，我们会在一到两个工作日内核对并更新对应的榜单信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-strip">
+        <h2 id="joinTitle">让好内容被更快找到</h2>
+        <p>如果你也在制作传媒剧MV，欢迎把作品信息提交给青柠光影。我们将按题材归类，并在榜单页提供稳定的入口展示，帮助更多观众看到你的作品。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyBtn" type="button">复制本站地址</button>
+          <a class="btn btn-ghost" href="#top">回到页面顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>青柠光影</h4>
+        <p>专注传媒剧mv入口17C的聚合导航，让每一次查找都更省时间。页面采用响应式布局，手机与桌面端均可流畅浏览。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-links">
+          <li><a href="#works">MV榜单</a></li>
+          <li><a href="#guide">入口指引</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容标签</h4>
+        <ul class="footer-links">
+          <li><a href="#works">都市传媒剧MV</a></li>
+          <li><a href="#works">古风MV专题</a></li>
+          <li><a href="#works">悬疑短篇MV</a></li>
+          <li><a href="#works">纪实风格精选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>投稿与合作：hello@qingning-guangying.example</p>
+        <p>更新时间：2026 年 12 月 24 日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 青柠光影 · 传媒剧mv入口17C聚合导航</span>
+      <span>本站内容均为资料索引与观看指引整理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var kw = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var okTag = (activeTag === '全部') || (tag === activeTag);
+      var okKey = !q || kw.indexOf(q) !== -1;
+      var show = okTag && okKey;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultHint.textContent = '共显示 ' + shown + ' 条结果' + (activeTag === '全部' ? '' : '（标签：' + activeTag + '）');
+    emptyHint.hidden = shown !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        numEl.textContent = base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        numEl.textContent = base + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var text = btn.querySelector('.fav-text');
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      text.textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本站地址已复制到剪贴板'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('本站地址已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
