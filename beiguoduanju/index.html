@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>贝果短剧_免费短剧在线观看_精品竖屏短剧平台</title>
+<meta name="description" content="贝果短剧是专注竖屏微短剧的在线播放平台，涵盖都市逆袭、甜宠爱情、悬疑反转等热门题材，每日更新精选短剧，支持免费观看与演员阵容查询。">
+<meta name="keywords" content="贝果短剧,短剧在线观看,竖屏短剧,精品短剧平台,短剧推荐">
+<meta name="author" content="贝果短剧">
+<meta property="og:title" content="贝果短剧_免费短剧在线观看_精品竖屏短剧平台">
+<meta property="og:description" content="贝果短剧专注竖屏微短剧，都市逆袭、甜宠爱情、悬疑反转每日更新，免费观看精选短剧与演员阵容。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "贝果短剧",
+  "description": "专注竖屏微短剧的在线播放平台，提供都市逆袭、甜宠爱情、悬疑反转等题材短剧的在线观看与剧集推荐。",
+  "url": "https://www.beiguoduanju.example.com",
+  "slogan": "短小精悍，好剧不停",
+  "sameAs": ["https://www.beiguoduanju.example.com/about"]
+}
+</script>
+<style>
+:root{
+  --main:#5B3DF5;
+  --main-dark:#3A22C0;
+  --accent:#FF7A45;
+  --ink:#1E1B2E;
+  --ink-soft:#4A4560;
+  --line:#E6E3F2;
+  --bg:#F7F6FC;
+  --card:#FFFFFF;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(60,42,150,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1160px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+
+/* header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,246,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--main);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:26px;height:26px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#FFB37A,var(--accent) 60%,#D9502A);
+  box-shadow:inset 0 0 0 5px rgba(255,255,255,.35);
+}
+nav.main-nav ul{display:flex;gap:1.4rem;flex-wrap:wrap}
+nav.main-nav a{
+  font-size:.95rem;color:var(--ink-soft);padding:.3rem .1rem;position:relative;
+  transition:color .2s ease;
+}
+nav.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--main);transition:width .25s ease;border-radius:2px;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--main)}
+nav.main-nav a:hover::after,nav.main-nav a:focus-visible::after{width:100%}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;cursor:pointer;font-size:1rem;color:var(--ink);
+}
+.nav-toggle:hover{border-color:var(--main);color:var(--main)}
+
+/* hero */
+.hero{
+  background:linear-gradient(140deg,#EDE7FF 0%,#F7F6FC 45%,#FFEFE6 100%);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero-tag{
+  display:inline-block;background:rgba(91,61,245,.10);color:var(--main-dark);
+  font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.25;font-weight:800;letter-spacing:.5px;
+  margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--main)}
+.hero p.sub{color:var(--ink-soft);font-size:clamp(.95rem,1.5vw,1.08rem);margin-bottom:1.6rem;max-width:34em}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 10px 24px rgba(91,61,245,.28)}
+.btn-primary:hover{background:var(--main-dark);transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--main-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--main);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(91,61,245,.4);outline-offset:2px}
+.hero-visual{
+  position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  aspect-ratio:4/3;
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:14px;left:14px;background:rgba(30,27,46,.82);color:#fff;
+  font-size:.82rem;padding:.4rem .85rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.2rem,2.4vw,1.7rem);color:var(--main);font-weight:800}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.2rem,5.5vw,4rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:44em}
+.section-head .eyebrow{
+  font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:1.5px;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;line-height:1.3;margin-bottom:.6rem}
+.section-head p{color:var(--ink-soft);font-size:.96rem}
+
+/* filter + cards */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--main);color:var(--main)}
+.chip[aria-pressed="true"]{background:var(--main);border-color:var(--main);color:#fff;font-weight:700}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#D6CFFA}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);color:var(--main-dark);
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;font-weight:700;line-height:1.4}
+.card-body p{font-size:.87rem;color:var(--ink-soft)}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);
+  font-size:.8rem;color:var(--ink-soft);
+}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.22rem .65rem;font-size:.78rem;color:var(--ink-soft);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s ease;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.active{background:rgba(255,122,69,.12);border-color:var(--accent);color:#D9502A;font-weight:700}
+.card.hidden{display:none}
+
+/* spotlight */
+.spotlight{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.spot-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2.2rem;align-items:center}
+.spot-grid img{border-radius:20px;box-shadow:var(--shadow)}
+.spot-text h2{font-size:clamp(1.35rem,2.8vw,1.85rem);font-weight:800;margin-bottom:.7rem;line-height:1.35}
+.spot-text p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.9rem}
+.spot-list{display:grid;gap:.55rem;font-size:.9rem;color:var(--ink-soft)}
+.spot-list li{padding-left:1.4rem;position:relative}
+.spot-list li::before{
+  content:"✓";position:absolute;left:0;color:var(--main);font-weight:800;
+}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:860px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;font-size:.97rem;position:relative;
+  list-style:none;color:var(--ink);transition:color .2s ease;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);
+  font-size:1.2rem;color:var(--main);transition:transform .2s ease;
+}
+.faq-item[open] summary{color:var(--main-dark)}
+.faq-item[open] summary::after{content:"–";transform:translateY(-50%) rotate(0deg)}
+.faq-item summary:hover{color:var(--main)}
+.faq-item summary:focus-visible{outline:2px solid var(--main);outline-offset:-2px}
+.faq-answer{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.9rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--main-dark),var(--main) 60%,#7A5CFF);
+  color:#fff;border-radius:24px;padding:clamp(2rem,4.5vw,3rem);text-align:center;
+  box-shadow:0 18px 40px rgba(58,34,192,.28);
+}
+.cta-band h2{font-size:clamp(1.35rem,3vw,1.9rem);font-weight:800;margin-bottom:.6rem}
+.cta-band p{opacity:.9;font-size:.95rem;max-width:40em;margin:0 auto 1.5rem}
+.cta-actions{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.24);border-color:#fff}
+
+/* footer */
+footer.site-footer{background:#1E1B2E;color:#C9C4DD;padding:2.6rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.footer-grid h4{color:#fff;font-size:.95rem;margin-bottom:.8rem;font-weight:700}
+.footer-grid p{font-size:.85rem;line-height:1.8;color:#A9A3C4}
+.footer-grid li{font-size:.85rem;color:#A9A3C4;margin-bottom:.4rem}
+.footer-grid a:hover{color:var(--accent)}
+.copyright{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.8rem;color:#8E88AB;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--main);color:#fff;font-size:1.05rem;box-shadow:0 8px 20px rgba(91,61,245,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .28s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--main-dark)}
+.toast{
+  position:fixed;left:50%;bottom:80px;transform:translate(-50%,20px);
+  background:rgba(30,27,46,.94);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.85rem;opacity:0;visibility:hidden;transition:all .28s ease;z-index:80;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main-nav.open{max-height:320px;padding:.6rem 0}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:0 5vw}
+  nav.main-nav li{border-bottom:1px solid var(--line)}
+  nav.main-nav li:last-child{border-bottom:none}
+  nav.main-nav a{display:block;padding:.8rem 0}
+  nav.main-nav a::after{display:none}
+  .hero-grid,.spot-grid{grid-template-columns:1fr}
+  .hero-visual{aspect-ratio:16/10}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .card-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">贝果短剧</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hots">热门短剧</a></li>
+        <li><a href="#spotlight">平台特色</a></li>
+        <li><a href="#news">短剧资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="hero-tag">竖屏微短剧 · 每日更新</span>
+          <h1>贝果短剧，让好故事<em>三分钟就上瘾</em></h1>
+          <p class="sub">贝果短剧专注于竖屏微短剧的创作与播放，覆盖都市逆袭、甜宠爱情、悬疑反转、家庭情感等热门题材。每集时长紧凑、节奏鲜明，通勤路上、午休间隙，都能完整看上一段精彩剧情。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#hots">浏览热门短剧</a>
+            <a class="btn btn-ghost" href="#spotlight">了解平台特色</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="贝果短剧观影场景，大屏幕播放竖屏短剧画面">
+          <span class="hero-badge">本周更新 120+ 集</span>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>1,800+</strong><span>部在播短剧</span></div>
+        <div class="stat"><strong>3.2亿</strong><span>累计播放人次</span></div>
+        <div class="stat"><strong>120+</strong><span>每周更新集数</span></div>
+        <div class="stat"><strong>4.8分</strong><span>用户综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hots">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Popular Series</span>
+        <h2>贝果短剧热门片单</h2>
+        <p>精选近期口碑与播放双高的短剧作品，按题材分类查看更直观。喜欢哪一部，点亮右下角的点赞数，我们会把更多同类好剧推给你。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按题材筛选短剧">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="都市" aria-pressed="false">都市逆袭</button>
+        <button class="chip" data-filter="爱情" aria-pressed="false">甜宠爱情</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑反转</button>
+        <button class="chip" data-filter="情感" aria-pressed="false">家庭情感</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="都市">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="贝果短剧都市逆袭题材短剧《逆风翻盘》夜间城市画面">
+            <span class="card-tag">都市逆袭</span>
+          </div>
+          <div class="card-body">
+            <h3>《逆风翻盘》</h3>
+            <p>被裁员的外卖骑手意外接手濒临倒闭的老字号，用三十集讲完一场翻身仗。台词锋利，反转密集。</p>
+            <div class="card-meta">
+              <span>共 30 集 · 已完结</span>
+              <button class="like-btn" data-likes="1286" aria-pressed="false">♥ <span class="num">1286</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="爱情">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=70" alt="贝果短剧甜宠爱情题材短剧《雨停之前说爱你》男女主角雨中相遇画面">
+            <span class="card-tag">甜宠爱情</span>
+          </div>
+          <div class="card-body">
+            <h3>《雨停之前说爱你》</h3>
+            <p>修伞匠与气象主播的错位缘分，从一把被借走的旧伞开始。节奏轻快，适合下班后轻松追完。</p>
+            <div class="card-meta">
+              <span>共 24 集 · 更新中</span>
+              <button class="like-btn" data-likes="964" aria-pressed="false">♥ <span class="num">964</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?auto=format&fit=crop&w=700&q=70" alt="贝果短剧悬疑反转题材短剧《第七通电话》深夜走廊氛围画面">
+            <span class="card-tag">悬疑反转</span>
+          </div>
+          <div class="card-body">
+            <h3>《第七通电话》</h3>
+            <p>每晚同一时间的陌生来电，牵出十年前的旧案。每集结尾都有一次推翻认知的转折。</p>
+            <div class="card-meta">
+              <span>共 20 集 · 已完结</span>
+              <button class="like-btn" data-likes="1532" aria-pressed="false">♥ <span class="num">1532</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="情感">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=700&q=70" alt="贝果短剧家庭情感题材短剧《老屋的第二道门》一家人围坐画面">
+            <span class="card-tag">家庭情感</span>
+          </div>
+          <div class="card-body">
+            <h3>《老屋的第二道门》</h3>
+            <p>母亲留下的旧宅里藏着一封信，三个子女各自的选择拼出了一个家的真相。细腻克制。</p>
+            <div class="card-meta">
+              <span>共 28 集 · 已完结</span>
+              <button class="like-btn" data-likes="721" aria-pressed="false">♥ <span class="num">721</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="贝果短剧都市题材短剧《工位在二十九楼》写字楼办公场景">
+            <span class="card-tag">都市逆袭</span>
+          </div>
+          <div class="card-body">
+            <h3>《工位在二十九楼》</h3>
+            <p>实习生的提案被窃取后，她选择用一场公开复盘会拿回属于自己的署名权。职场观察真实。</p>
+            <div class="card-meta">
+              <span>共 26 集 · 更新中</span>
+              <button class="like-btn" data-likes="1105" aria-pressed="false">♥ <span class="num">1105</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="爱情">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="贝果短剧甜宠爱情题材短剧《甜度超标》咖啡馆对话画面">
+            <span class="card-tag">甜宠爱情</span>
+          </div>
+          <div class="card-body">
+            <h3>《甜度超标》</h3>
+            <p>甜品师与甜品评测员的互相较劲，从一份被打了低分的蛋糕开始。台词俏皮，画面治愈。</p>
+            <div class="card-meta">
+              <span>共 22 集 · 已完结</span>
+              <button class="like-btn" data-likes="842" aria-pressed="false">♥ <span class="num">842</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="贝果短剧悬疑题材短剧《雾里看证》放映厅与胶片画面">
+            <span class="card-tag">悬疑反转</span>
+          </div>
+          <div class="card-body">
+            <h3>《雾里看证》</h3>
+            <p>老放映员从一段废胶片里认出了失踪多年的面孔，线索就藏在每一帧之间。氛围感十足。</p>
+            <div class="card-meta">
+              <span>共 18 集 · 更新中</span>
+              <button class="like-btn" data-likes="1379" aria-pressed="false">♥ <span class="num">1379</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="情感">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=70" alt="贝果短剧家庭情感题材短剧《周末回家吃饭》餐桌与窗外光线">
+            <span class="card-tag">家庭情感</span>
+          </div>
+          <div class="card-body">
+            <h3>《周末回家吃饭》</h3>
+            <p>一位父亲的拿手菜谱，记下了三个孩子二十年的成长分歧。生活流叙事，后劲很大。</p>
+            <div class="card-meta">
+              <span>共 25 集 · 已完结</span>
+              <button class="like-btn" data-likes="658" aria-pressed="false">♥ <span class="num">658</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="贝果短剧都市逆袭题材短剧《县城来的合伙人》清晨集市画面">
+            <span class="card-tag">都市逆袭</span>
+          </div>
+          <div class="card-body">
+            <h3>《县城来的合伙人》</h3>
+            <p>两个年轻人在大城市合开一间修车铺，从被嘲到被求合作。热血、直白，适合一口气刷完。</p>
+            <div class="card-meta">
+              <span>共 32 集 · 更新中</span>
+              <button class="like-btn" data-likes="1024" aria-pressed="false">♥ <span class="num">1024</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="sr-only" id="filterStatus" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="spotlight" class="spotlight">
+    <div class="container">
+      <div class="spot-grid">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=70" alt="贝果短剧创作团队在拍摄现场进行竖屏短剧镜头调度">
+        <div class="spot-text">
+          <h2>贝果短剧为什么好追</h2>
+          <p>贝果短剧把竖屏观影体验放在第一位，从分镜设计、字幕排版到演职员信息展示，都按手机端的使用习惯反复打磨。我们相信短剧不只是“快”，更要在极短篇幅里留下完整情绪。</p>
+          <ul class="spot-list">
+            <li>单集 1 至 3 分钟，剧情密度高，开头即入戏</li>
+            <li>竖屏原生拍摄，字幕不与人物面部重叠</li>
+            <li>剧集信息完整，主演、导演、更新进度一目了然</li>
+            <li>题材分区清晰，按心情就能找到想看的片单</li>
+            <li>清晰度可选，弱网环境也能稳定播放</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">News &amp; Notes</span>
+        <h2>贝果短剧与行业动态</h2>
+        <p>关于短剧创作、观众偏好与平台运营的观察笔记，不定期更新，帮助你更了解竖屏短剧这门正在生长的内容形态。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="短剧拍摄现场导演监视器与灯光设备">
+            <span class="card-tag">创作笔记</span>
+          </div>
+          <div class="card-body">
+            <h3>三分钟一集，故事还能讲多深</h3>
+            <p>贝果短剧的编剧团队坚持“每集一个钩子、每五集一次回扣”的写法。看似篇幅受限，反而逼着创作者把每一句台词都用在推进人物关系上，剪掉所有可删的过渡戏。</p>
+            <div class="card-meta"><span>2026年12月</span><span>阅读约 4 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="观众在手机上观看竖屏短剧并浏览评论">
+            <span class="card-tag">观众观察</span>
+          </div>
+          <div class="card-body">
+            <h3>观众为什么愿意连刷十集</h3>
+            <p>从贝果短剧的后台数据看，观众选择续看的关键往往不是大场面，而是“想知道他接下来怎么回应”。人物态度一旦立住，情绪就会自然推着手指滑动下一集。</p>
+            <div class="card-meta"><span>2026年12月</span><span>阅读约 5 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=70" alt="贝果短剧制作团队会议讨论片单排期">
+            <span class="card-tag">平台播报</span>
+          </div>
+          <div class="card-body">
+            <h3>十二月片单：现实题材比重提升</h3>
+            <p>本月贝果短剧上新短剧三十余部，其中都市与现实生活题材占比明显上升。职场、创业、代际沟通成为高频关键词，甜宠与悬疑依然是稳定收看的两大类型。</p>
+            <div class="card-meta"><span>2026年12月</span><span>阅读约 3 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于贝果短剧的常见问题</h2>
+        <p>点击问题标题即可展开查看解答，若仍有疑问，可通过页面底部的联系方式与我们沟通。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>贝果短剧可以直接免费观看吗？</summary>
+          <div class="faq-answer">贝果短剧上的大部分短剧作品提供免费观看，部分新上线剧集会在更新期内开放试看集数。页面中的片单卡片会标注完结或更新中状态，方便你判断是否需要追更。</div>
+        </details>
+        <details class="faq-item">
+          <summary>短剧的更新节奏是怎样的？</summary>
+          <div class="faq-answer">贝果短剧采取分批更新方式，通常每周固定时间上新集数，热门作品会提高周更频率。每部剧的更新时间会在剧集详情信息中说明，建议先收藏喜欢的片单再安排观看。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如何按题材快速找到想看的短剧？</summary>
+          <div class="faq-answer">在本页“热门片单”区域，点击都市逆袭、甜宠爱情、悬疑反转或家庭情感等题材标签，页面会立即筛选出对应作品，再次点击“全部”即可恢复完整列表。</div>
+        </details>
+        <details class="faq-item">
+          <summary>贝果短剧支持哪些设备播放？</summary>
+          <div class="faq-answer">贝果短剧以竖屏观看为核心体验，适配手机、平板与桌面浏览器。页面采用响应式布局，在不同屏幕宽度下会自动调整卡片排布与导航形式，平板与电脑端的观看同样顺畅。</div>
+        </details>
+        <details class="faq-item">
+          <summary>创作者可以向贝果短剧投稿吗？</summary>
+          <div class="faq-answer">可以。贝果短剧长期面向编剧、导演与制作团队开放合作入口，欢迎提交完整剧本或成片样片。我们对都市现实、悬疑反转与情感类题材尤其感兴趣，审核通过后会安排对应频道上线。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="cta-band">
+        <h2>把下一部好短剧，交给贝果短剧</h2>
+        <p>无论你是想找一部三分钟就能入戏的短剧，还是想把自己的故事送上竖屏，贝果短剧都欢迎你的加入。</p>
+        <div class="cta-actions">
+          <a class="btn btn-ghost" href="mailto:hello@beiguoduanju.example.com">发送合作邮件</a>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>贝果短剧</h4>
+        <p>专注竖屏微短剧的在线播放平台，覆盖都市逆袭、甜宠爱情、悬疑反转与家庭情感等题材，让每一段碎片时间都有好故事可看。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#hots">热门短剧片单</a></li>
+          <li><a href="#spotlight">平台特色</a></li>
+          <li><a href="#news">行业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li>都市逆袭短剧</li>
+          <li>甜宠爱情短剧</li>
+          <li>悬疑反转短剧</li>
+          <li>家庭情感短剧</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>合作邮箱：hello@beiguoduanju.example.com</li>
+          <li>商务合作：bd@beiguoduanju.example.com</li>
+          <li>工作时间：周一至周五 10:00-19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 贝果短剧 · 保留所有权利</span>
+      <span>本站内容为演示页面，短剧信息为示例数据</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (navToggle && mainNav) {
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var status = document.getElementById('filterStatus');
+  if (chips.length) {
+    chips.forEach(function(chip){
+      chip.addEventListener('click', function(){
+        chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+        chip.setAttribute('aria-pressed','true');
+        var f = chip.getAttribute('data-filter');
+        var count = 0;
+        cards.forEach(function(card){
+          var show = (f === 'all') || (card.getAttribute('data-cat') === f);
+          card.classList.toggle('hidden', !show);
+          if (show) count++;
+        });
+        if (status) status.textContent = '已筛选出 ' + count + ' 部短剧';
+      });
+    });
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var numEl = btn.querySelector('.num');
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      numEl.textContent = active ? (base + 1) : base;
+    });
+  });
+
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    window.addEventListener('scroll', function(){
+      toTop.classList.toggle('show', window.scrollY > 420);
+    });
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  var copyBtn = document.getElementById('copyLinkBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
